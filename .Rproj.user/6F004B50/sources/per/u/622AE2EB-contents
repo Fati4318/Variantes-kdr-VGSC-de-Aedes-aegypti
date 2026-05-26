@@ -1,0 +1,4 @@
+data(qualityReportData)
+data(sangerReadFData)
+qualityBasePlot(qualityReportData)
+qualityBasePlot(sangerReadFData)
